@@ -1,0 +1,20 @@
+{
+  "display_list": [],
+  "display_properties": [],
+  "filters": {
+    "inactif": false
+  },
+  "genre": "M",
+  "geometry_type": [
+    "Point",
+    "Polygon"
+  ],
+  "label": "pre-implantatoire",
+  "label_list": "pre-implantatoires",
+  "sorts": [
+    {
+      "dir": "asc",
+      "prop": "last_visit"
+    }
+  ]
+}

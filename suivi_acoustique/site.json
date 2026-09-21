@@ -10,10 +10,13 @@
       "dir": "asc"
     }
   ],
-  "label": "Eolienne",
-  "label_list": "Eoliennes",
-  "genre": "F",
-  "geometry_type": "Point",
+  "label": "Site",
+  "label_list": "Sites",
+  "genre": "M",
+  "geometry_type": [
+    "Point",
+    "Polygon"
+  ],
   "display_properties": [
     "base_site_name",
     "uuid_base_site",
