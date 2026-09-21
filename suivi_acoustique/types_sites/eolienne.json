@@ -1,54 +1,68 @@
 {
-    "display_list": [
-    ],
-    "display_properties": [
-      "hauteur_eolienne",
-      "longueur_pales",
-      "diametre_rotor",
-      "distance_lisiere"
-    ],
-    "filters": {
-      "inactif": false
+  "display_list": [],
+  "display_properties": [
+    "hauteur_eolienne",
+    "longueur_pales",
+    "diametre_rotor",
+    "distance_lisiere"
+  ],
+  "filters": {
+    "inactif": false
+  },
+  "genre": "M",
+  "geometry_type": "Point",
+  "label": "Eolienne",
+  "label_list": "Eoliennes",
+  "sorts": [
+    {
+      "dir": "asc",
+      "prop": "last_visit"
+    }
+  ],
+  "specific": {
+    "id_inventor": {
+      "required": false,
+      "hidden": true
     },
-    "genre": "M",
-    "geometry_type": "Point",
-    "label": "Eolienne",
-    "label_list": "Eoliennes",
-    "sorts": [
-      {
-        "dir": "asc",
-        "prop": "last_visit"
-      }
-    ],
-    "specific": {
-      "id_inventor": {
-        "required": false,
-        "hidden": true
-      },
-      "diametre_rotor": {
-        "attribut_label": "Diamètre du rotor (m) ",
-        "min": 0,
-        "required": true,
-        "type_widget": "number"
-      },
-      "distance_lisiere": {
-        "attribut_label": "Distance à la lisière arborée (m)",
-        "definition": "Distance en mètres de l'éolienne à la lisière arborée (haie ou lisière forestière >3m) la plus proche.",
-        "min": 0,
-        "required": true,
-        "type_widget": "number"
-      },
-      "hauteur_eolienne": {
-        "attribut_label": "Hauteur éolienne (m)",
-        "min": 0,
-        "required": true,
-        "type_widget": "number"
-      },
-      "longueur_pales": {
-        "attribut_label": "Longueur pales éolienne (m) ",
-        "min": 0,
-        "required": true,
-        "type_widget": "number"
+    "diametre_rotor": {
+      "attribut_label": "Diamètre du rotor (m) ",
+      "min": 0,
+      "required": true,
+      "type_widget": "number"
+    },
+    "distance_lisiere": {
+      "attribut_label": "Distance à la lisière arborée (m)",
+      "definition": "Distance en mètres de l'éolienne à la lisière arborée (haie ou lisière forestière >3m) la plus proche.",
+      "min": 0,
+      "required": true,
+      "type_widget": "number"
+    },
+    "hauteur_eolienne": {
+      "attribut_label": "Hauteur éolienne (m)",
+      "min": 0,
+      "required": true,
+      "type_widget": "number"
+    },
+    "longueur_pales": {
+      "attribut_label": "Longueur pales éolienne (m) ",
+      "min": 0,
+      "required": true,
+      "type_widget": "number"
+    },
+    "id_epi": {
+      "attribut_label": "Zone d'étude pré-implantatoire précédente",
+      "definition": "Zone d'étude pré-implantatoire ayant précédé l'implantation de cette éolienne.",
+      "type_widget": "datalist",
+      "type_util": "site",
+      "api": "__MONITORINGS_PATH/sites",
+      "application": "GeoNature",
+      "keyValue": "id_base_site",
+      "keyLabel": "base_site_name",
+      "data_path": "items",
+      "required": false,
+      "params": {
+        "types_site": "A_COMPLETER_ID_NOMENCLATURE_TYPE_SITE_EPI"
       }
     }
   }
+}
