@@ -32,7 +32,7 @@
       "multiple": false,
       "api": "taxref/allnamebylist/__MODULE.ID_LIST_TAXONOMY",
       "application": "TaxHub",
-      "type_util": "taxonomie",
+      "type_util": "taxonomy",
       "required": true
     },
     "liste_cd_nom": {
@@ -44,7 +44,7 @@
       "api": "taxref/allnamebylist/__MODULE.ID_LIST_TAXONOMY",
       "params": {"limit": "100000"},
       "application": "TaxHub",
-      "type_util": "taxonomie",
+      "type_util": "taxonomy",
       "required": true
     },
     "type_effectif": {
