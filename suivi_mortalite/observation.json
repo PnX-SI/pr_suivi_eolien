@@ -68,7 +68,7 @@
       "api": "taxref/allnamebylist/__MODULE.ID_LIST_TAXONOMY",
       "params": {"limit": "100000"},
       "application": "TaxHub",
-      "type_util": "taxonomie",
+      "type_util": "taxonomy",
       "required": true,
       "hidden": false
     },

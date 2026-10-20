@@ -48,21 +48,6 @@
       "min": 0,
       "required": true,
       "type_widget": "number"
-    },
-    "id_epi": {
-      "attribut_label": "Zone d'étude pré-implantatoire précédente",
-      "definition": "Zone d'étude pré-implantatoire ayant précédé l'implantation de cette éolienne.",
-      "type_widget": "datalist",
-      "type_util": "site",
-      "api": "__MONITORINGS_PATH/sites",
-      "application": "GeoNature",
-      "keyValue": "id_base_site",
-      "keyLabel": "base_site_name",
-      "data_path": "items",
-      "required": false,
-      "params": {
-        "types_site": "A_COMPLETER_ID_NOMENCLATURE_TYPE_SITE_EPI"
-      }
     }
   }
 }
