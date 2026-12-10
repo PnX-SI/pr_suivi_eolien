@@ -3,6 +3,7 @@
   "display_properties": [
     "id_dataset",
     "uuid_base_visit",
+    "id_nomenclature_contexte_saisie",
     "id_base_site",
     "observers_txt",
     "type_donnee",
@@ -23,6 +24,15 @@
   "display_list": ["visit_date_min", "type_donnee", "observers_txt"],
   "map_label_field_name": "base_site_code",
   "specific": {
+    "id_nomenclature_contexte_saisie": {
+      "type_widget": "nomenclature",
+      "attribut_label": "Contexte de saisie",
+      "code_nomenclature_type": "CONTEXTE_SAISIE",
+      "definition": "Contexte de la saisie de l'éolienne : éolienne implantée initialement à la création du parc (Initial), repowering (Repowering) ou extension du parc (Extension).",
+      "type_util": "nomenclature",
+      "required": true,
+      "hidden": false
+    },
     "observers": {
       "required": false,
       "hidden": true

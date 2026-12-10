@@ -24,6 +24,11 @@
       "mnemonique": "PRES_FORET",
       "label_default": "Présence de forêt",
       "definition_default": "Présence de forêt à l'emplacement du cadavre."
+    },
+    {
+      "mnemonique": "CONTEXTE_SAISIE",
+      "label_default": "Contexte de saisie",
+      "definition_default": "Contexte de la saisie de l'éolienne : éolienne implantée initialement à la création du parc, repowering ou extension du parc."
     }
   ],
   "nomenclatures": [
@@ -124,6 +129,27 @@
       "mnemonique": "0",
       "label_default": "Pas de forêt",
       "definition_default": ""
+    },
+    {
+      "type": "CONTEXTE_SAISIE",
+      "cd_nomenclature": "Ini",
+      "mnemonique": "Ini",
+      "label_default": "Initial",
+      "definition_default": "Éolienne implantée initialement à la création du parc."
+    },
+    {
+      "type": "CONTEXTE_SAISIE",
+      "cd_nomenclature": "Rep",
+      "mnemonique": "Rep",
+      "label_default": "Repowering",
+      "definition_default": "Éolienne constituant un repowering du parc."
+    },
+    {
+      "type": "CONTEXTE_SAISIE",
+      "cd_nomenclature": "Ext",
+      "mnemonique": "Ext",
+      "label_default": "Extension",
+      "definition_default": "Éolienne constituant une extension du parc."
     }
   ]
 }

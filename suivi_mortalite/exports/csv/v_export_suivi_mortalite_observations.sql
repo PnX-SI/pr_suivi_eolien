@@ -22,7 +22,7 @@ select tm.module_code as protocole,
     ref_nomenclatures.get_nomenclature_label(
         (toc.data->>'id_nomenclature_life_stage')::integer
     ) as Age,
-    toc.data->>'ditance_eol' as DistEolienne,
+    toc.data->>'distance_eolienne' as DistEolienne,
     toc.data->>'hauteur_veg' as HauteurVeg,
     toc.data->>'count_min' as CountMin,
     toc.data->>'count_max' as CountMax,

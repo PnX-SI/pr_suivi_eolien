@@ -89,6 +89,11 @@
       "mnemonique": "TYPE_DUREE",
       "label_default": "Type Durée",
       "definition_default": "Catégorie de durée d'enregistrement ou d'écoute sur le point/transect d'échantillonnage."
+    },
+    {
+      "mnemonique": "CONTEXTE_SAISIE",
+      "label_default": "Contexte de saisie",
+      "definition_default": "Contexte de la saisie de l'éolienne : éolienne implantée initialement à la création du parc, repowering ou extension du parc."
     }
   ],
   "nomenclatures": [
@@ -742,6 +747,27 @@
       "mnemonique": "45",
       "label_default": "Autre",
       "definition_default": ""
+    },
+    {
+      "type": "CONTEXTE_SAISIE",
+      "cd_nomenclature": "Ini",
+      "mnemonique": "Ini",
+      "label_default": "Initial",
+      "definition_default": "Éolienne implantée initialement à la création du parc."
+    },
+    {
+      "type": "CONTEXTE_SAISIE",
+      "cd_nomenclature": "Rep",
+      "mnemonique": "Rep",
+      "label_default": "Repowering",
+      "definition_default": "Éolienne constituant un repowering du parc."
+    },
+    {
+      "type": "CONTEXTE_SAISIE",
+      "cd_nomenclature": "Ext",
+      "mnemonique": "Ext",
+      "label_default": "Extension",
+      "definition_default": "Éolienne constituant une extension du parc."
     }
   ]
 }

@@ -1,17 +1,34 @@
 {
-  "cruved": { "C": 1, "U": 1, "D": 3 },
+  "cruved": {
+    "C": 1,
+    "U": 1,
+    "D": 3
+  },
   "display_properties": [
     "id_dataset",
     "uuid_base_visit",
+    "id_nomenclature_contexte_saisie",
     "id_base_site",
     "type_donnee",
     "observers_txt",
     "visit_date_min",
-    "visit_date_max"
-   ],
-  "display_list": ["visit_date_min", "presence_foret", "hauteur_veg"],
+    "visit_date_max",
+    "id_nomenclature_type_cadavre"
+  ],
+  "display_list": [
+    "visit_date_min"
+  ],
   "map_label_field_name": "base_site_code",
   "specific": {
+    "id_nomenclature_contexte_saisie": {
+      "type_widget": "nomenclature",
+      "attribut_label": "Contexte de saisie",
+      "code_nomenclature_type": "CONTEXTE_SAISIE",
+      "definition": "Contexte de la saisie de l'éolienne : éolienne implantée initialement à la création du parc (Initial), repowering (Repowering) ou extension du parc (Extension).",
+      "type_util": "nomenclature",
+      "required": true,
+      "hidden": false
+    },
     "observers": {
       "required": false,
       "hidden": true
@@ -27,7 +44,7 @@
       "hidden": true,
       "required": true
     },
-     "visit_date_min": {
+    "visit_date_min": {
       "type_widget": "date",
       "attribut_label": "Date du test de persistance",
       "required": true
@@ -37,6 +54,14 @@
       "attribut_label": "Date de fin",
       "hidden": true,
       "required": true
+    },
+    "id_nomenclature_type_cadavre": {
+      "type_widget": "nomenclature",
+      "attribut_label": "Type de Cadavre",
+      "code_nomenclature_type": "TYPE_CADAVRE",
+      "type_util": "nomenclature",
+      "required": true,
+      "hidden": false
     }
   },
   "change": [

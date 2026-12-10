@@ -6,12 +6,9 @@ select tm.module_code as protocole,
     tbv.id_base_visit,
     tobs.id_observation,
     tobs.cd_nom,
-    ref_nomenclatures.get_nomenclature_label(
-        (toc.data->>'id_nomenclature_presence_foret')::integer
-    ) as PresForet,
     toc.data->>'date_depot_cadavre' as DateDepot,
-    toc.data->>'date_derniere_pres_cad' as DateDernierePresence,
-    toc.data->>'date_premiere_abs_cad' as DatePremiereAbsence,
+    toc.data->>'date_derniere_pres_cadavre' as DateDernierePresence,
+    toc.data->>'date_premiere_abs_cadavre' as DatePremiereAbsence,
     string_agg(
         distinct concat (UPPER(tr.nom_role), ' ', tr.prenom_role),
         ', '

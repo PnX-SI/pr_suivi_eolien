@@ -3,6 +3,7 @@
         "id_base_site",
         "id_dataset",
         "uuid_base_visit",
+        "contexte_saisie",
         "type_etude",
         "identifiant_acoustique",
         "type_replicas",
@@ -89,6 +90,15 @@
     ],
     "map_label_field_name": "base_site_code",
     "specific": {
+        "contexte_saisie": {
+            "type_widget": "nomenclature",
+            "attribut_label": "Contexte de saisie",
+            "code_nomenclature_type": "CONTEXTE_SAISIE",
+            "definition": "Contexte de la saisie de l'éolienne : éolienne implantée initialement à la création du parc (Initial), repowering (Repowering) ou extension du parc (Extension).",
+            "type_util": "nomenclature",
+            "required": true,
+            "hidden": false
+        },
         "type_etude": {
             "type_widget": "nomenclature",
             "attribut_label": "Type d'étude, pré ou post-implantation.",
