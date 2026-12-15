@@ -31,6 +31,11 @@
     "last_visit"
   ],
   "specific": {
+    "types_site": {
+      "nullDefault": false,
+      "hidden": "({value}) => __MODULE.IDS_TYPE_SITE.length === 1",
+      "definition": "Type(s) de site. Si un seul type de site est configuré pour le protocole, il est sélectionné par défaut et le champ est masqué."
+    },
     "base_site_code": {
       "type_widget": "text",
       "attribut_label": "Identifiant administratif de l'éolienne",
