@@ -1,16 +1,33 @@
 {
-  "cruved": { "C": 1, "U": 1, "D": 3 },
+  "cruved": {
+    "C": 1,
+    "U": 1,
+    "D": 3
+  },
   "display_properties": [
+    "id_dataset",
+    "uuid_base_visit",
+    "id_nomenclature_contexte_saisie",
     "observers_txt",
     "id_base_site",
     "type_donnee",
     "visit_date_min",
-    "visit_date_max",
-    "hauteur_moy_veg"
-   ],
-  "display_list": ["visit_date_min", "hauteur_veg"],
+    "visit_date_max"
+  ],
+  "display_list": [
+    "visit_date_min"
+  ],
   "map_label_field_name": "base_site_code",
   "specific": {
+    "id_nomenclature_contexte_saisie": {
+      "type_widget": "nomenclature",
+      "attribut_label": "Contexte de saisie",
+      "code_nomenclature_type": "CONTEXTE_SAISIE",
+      "definition": "Contexte de la saisie de l'éolienne : éolienne implantée initialement à la création du parc (Initial), repowering (Repowering) ou extension du parc (Extension).",
+      "type_util": "nomenclature",
+      "required": true,
+      "hidden": false
+    },
     "observers": {
       "required": false,
       "hidden": true
@@ -19,9 +36,6 @@
       "required": false,
       "hidden": true
     },
-    "id_dataset": {
-      "hidden": "({meta}) => return(meta.dataset && Object.keys(meta.dataset).length == 1)"
-    },
     "type_donnee": {
       "type_widget": "text",
       "attribut_label": "Type de donnée",
@@ -29,7 +43,7 @@
       "hidden": true,
       "required": true
     },
-     "visit_date_min": {
+    "visit_date_min": {
       "type_widget": "date",
       "attribut_label": "Date du test observateur",
       "required": true
@@ -39,13 +53,6 @@
       "attribut_label": "Date de fin",
       "hidden": true,
       "required": true
-    },
-    "hauteur_moy_veg": {
-      "type_widget": "number",
-      "attribut_label": "Hauteur moyenne de la végétation",
-      "definition": "Estimation de la hauteur moyenne de la végétation herbacée à buissonnante sur l'ensemble de la surface prospectée, incluant les zones de sous-bois si prospectées, en centimètres.",
-      "required": true,
-      "min":0
     }
   },
   "change": [

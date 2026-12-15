@@ -10,12 +10,16 @@
       "dir": "asc"
     }
   ],
-  "label": "Gîte",
-  "label_list": "Gîtes",
+  "label": "Site",
+  "label_list": "Sites",
   "genre": "M",
-  "geometry_type": "Point",
+  "geometry_type": [
+    "Point",
+    "Polygon"
+  ],
   "display_properties": [
     "base_site_name",
+    "uuid_base_site",
     "base_site_code",
     "first_use_date",
     "id_inventor",
@@ -27,5 +31,11 @@
     "last_visit",
     "id_nomenclature_type_gite"
   ],
-  "specific": {}
+  "specific": {
+    "types_site": {
+      "nullDefault": false,
+      "hidden": "({value}) => __MODULE.IDS_TYPE_SITE.length === 1",
+      "definition": "Type(s) de site. Si un seul type de site est configuré pour le protocole, il est sélectionné par défaut et le champ est masqué."
+    }
+  }
 }

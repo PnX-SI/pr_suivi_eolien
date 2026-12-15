@@ -1,5 +1,4 @@
 {
-  
   "display_properties": [
     "geometrie",
     "distance_eolienne",
@@ -8,7 +7,6 @@
     "cd_nom",
     "liste_cd_nom",
     "id_nomenclature_sex",
-    "identifiant_cadavre",
     "id_nomenclature_presence_foret"
   ],
   "display_list": [
@@ -17,7 +15,6 @@
     "cd_nom",
     "liste_cd_nom",
     "id_nomenclature_sex",
-    "identifiant_cadavre",
     "id_nomenclature_presence_foret"
   ],
   "map_label_field_name": "base_site_code",
@@ -51,14 +48,6 @@
       "multiple": false,
       "min": 0
     },
-    "identifiant_cadavre": {
-      "type_widget": "number",
-      "attribut_label": "Numéro du cadavre servant au test de persitance.",
-      "definition": "En prévision du test de persistance, une ligne par cadavre et pas test devra être renseignée.",
-      "required": true,
-      "multiple": false,
-      "min": 0
-    },
     "liste_cd_nom": {
       "type_widget": "datalist",
       "attribut_label": "Liste des taxons quand seul la famille d'un cadavre est identifiable (champ cd_nom).",
@@ -66,9 +55,11 @@
       "keyLabel": "__MODULE.TAXONOMY_DISPLAY_FIELD_NAME",
       "multiple": true,
       "api": "taxref/allnamebylist/__MODULE.ID_LIST_TAXONOMY",
-      "params": {"limit": "100000"},
+      "params": {
+        "limit": "100000"
+      },
       "application": "TaxHub",
-      "type_util": "taxonomie",
+      "type_util": "taxonomy",
       "required": true,
       "hidden": false
     },
@@ -92,6 +83,5 @@
       "hidden": true
     }
   },
-  "change": [
-  ]
+  "change": []
 }
